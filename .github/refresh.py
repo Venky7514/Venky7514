@@ -9,7 +9,7 @@ for repo in ('Venky7514/Stalker-Search', 'Venky7514/FlashTruth',
         request.add_header('Authorization', 'Bearer ' + os.environ['GH_TOKEN'])
     with urllib.request.urlopen(request, timeout=20) as response:
         count = int(json.load(response)['stargazers_count'])
-    card = Path('assets') / (repo.split('/')[1] + '.svg')
+    card = Path('assets/compact') / (repo.split('/')[1] + '.svg')
     updated, matches = re.subn(r'(?<=id="stars">)[0-9,]+', f'{count:,}', card.read_text())
     if matches != 1:
         raise ValueError(f'Missing star count in {card}')
