@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="264" viewBox="0 0 1080 264">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="218" viewBox="0 0 1080 218">
 <title>Venki · C++, C, Python and Rust</title>
-<rect width="1080" height="264" rx="16" fill="#0f1722"/>
+<rect width="1080" height="218" fill="#0f1722"/>
 <g font-family="DejaVu Sans Mono,monospace">
-<g transform="translate(-136 -170)"><text x="55" y="224" xml:space="preserve" font-size="21" fill="#b69aff">                   /\</text>
+<g transform="translate(-90 -147) scale(.83)"><text x="55" y="224" xml:space="preserve" font-size="21" fill="#b69aff">                   /\</text>
 <text x="55" y="252" xml:space="preserve" font-size="21" fill="#b69aff">                  /  \</text>
 <text x="55" y="280" xml:space="preserve" font-size="21" fill="#b69aff">                 /\   \</text>
 <text x="55" y="308" xml:space="preserve" font-size="21" fill="#b69aff">                /      \</text>
 <text x="55" y="336" xml:space="preserve" font-size="21" fill="#b69aff">               /   ,,   \</text>
 <text x="55" y="364" xml:space="preserve" font-size="21" fill="#b69aff">              /   |  |  -\</text>
 <text x="55" y="392" xml:space="preserve" font-size="21" fill="#b69aff">             /_-&#x27;    &#x27;-_\</text></g>
-<text x="340" y="74" font-size="39" font-weight="bold" fill="#edf3ff">Venki<tspan fill="#bbacff">_</tspan></text>
+<text x="340" y="58" font-size="39" font-weight="bold" fill="#edf3ff">Venki<tspan fill="#bbacff">_</tspan></text>
 <g font-size="21" fill="#bbacff">
-<text x="340" y="125">languages<tspan x="510" fill="#d0dbea">C++ / C / Python / Rust</tspan></text>
-<text x="340" y="166">focus<tspan x="510" fill="#d0dbea">AI / machine learning / OSINT</tspan></text>
-<text x="340" y="207">hardware<tspan x="510" fill="#d0dbea">storage devices / performance</tspan></text>
+<text x="340" y="104">languages<tspan x="510" fill="#d0dbea">C++ / C / Python / Rust</tspan></text>
+<text x="340" y="144">focus<tspan x="510" fill="#d0dbea">AI / machine learning / OSINT</tspan></text>
+<text x="340" y="184">hardware<tspan x="510" fill="#d0dbea">storage devices / performance</tspan></text>
 </g></g></svg>
