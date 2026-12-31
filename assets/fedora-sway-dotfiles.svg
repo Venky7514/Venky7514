@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="174" viewBox="0 0 480 174">
+<title>Fedora Sway Dotfiles — LINUX</title>
+<rect x="1" y="1" width="478" height="172" rx="16" fill="#0f1722" stroke="#30455b" stroke-width="2"/>
+<g font-family="DejaVu Sans Mono,monospace">
+<text x="24" y="35" font-size="14" fill="#7dcfff" letter-spacing="1.5">03 / LINUX</text>
+<path transform="translate(411 19) scale(.88)" d="M4 6H44V36H4ZM19 6V36M19 21H44M16 43H32M24 36V43" fill="none" stroke="#7dcfff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="78" font-weight="bold" font-size="26" fill="#edf3ff">Fedora Sway Dotfiles</text>
+<text x="24" y="116" font-size="18" fill="#b8c9dc">My Fedora desktop with Sway, Waybar</text>
+<text x="24" y="143" font-size="18" fill="#b8c9dc">and wallpaper-based Pywal themes.</text>
+</g></svg>
