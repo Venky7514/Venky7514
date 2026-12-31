@@ -11,7 +11,7 @@ for repo in ('Venky7514/Stalker-Search', 'Venky7514/FlashTruth',
         request.add_header('Authorization', 'Bearer ' + os.environ['GH_TOKEN'])
     with urllib.request.urlopen(request, timeout=20) as response:
         count = int(json.load(response)['stargazers_count'])
-    link = re.escape(f'(https://github.com/{repo}) · ☆ ')
+    link = re.escape(f'(https://github.com/{repo})** &nbsp; <samp>☆ ')
     text, matches = re.subn(rf'(?<={link})[0-9,]+', f'{count:,}', text)
     if matches != 1:
         raise ValueError(f'Missing star count for {repo}')
