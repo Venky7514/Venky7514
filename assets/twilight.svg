@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 86" width="1440" height="258" shape-rendering="crispEdges">
+<title>Venki · ヴェンキ</title><desc>A cat watches the sunset over Mount Fuji from a rooftop.</desc>
+<style>
+@keyframes shimmer {0%,100%{opacity:.43} 50%{opacity:1}}
+@keyframes swish {0%,37%,100%{transform:rotate(0deg)} 52%{transform:rotate(10deg)} 68%{transform:rotate(-7deg)} 82%{transform:rotate(3deg)}}
+@keyframes curl {0%,39%,100%{transform:rotate(0deg)} 55%{transform:rotate(13deg)} 70%{transform:rotate(-8deg)} 85%{transform:rotate(4deg)}}
+@media (prefers-reduced-motion:no-preference) {
+.star{animation:shimmer 5s ease-in-out infinite}
+#tail{transform-origin:398px 96px;animation:swish 7.8s ease-in-out infinite}
+#tip{transform-origin:417px 87px;animation:curl 7.8s ease-in-out infinite}
+}
+</style>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#353650"/><stop offset=".38" stop-color="#75627e"/><stop offset=".72" stop-color="#c38888"/><stop offset="1" stop-color="#efb294"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0H480V86H0Z"/>
+<g class="star" style="animation-delay:-0.00s;animation-duration:4.00s"><path fill="#ffe5c7" d="M206 15h5v1h-5z"/>
+<path fill="#ffe5c7" d="M208 13h1v5h-1z"/></g><g class="star" style="animation-delay:-1.37s;animation-duration:4.63s"><path fill="#ffe5c7" d="M244 35h5v1h-5z"/>
+<path fill="#ffe5c7" d="M246 33h1v5h-1z"/></g><g class="star" style="animation-delay:-2.74s;animation-duration:5.26s"><path fill="#ffe5c7" d="M11 18h5v1h-5z"/>
+<path fill="#ffe5c7" d="M13 16h1v5h-1z"/></g><g class="star" style="animation-delay:-4.11s;animation-duration:5.89s"><path fill="#ffe5c7" d="M326 11h5v1h-5z"/>
+<path fill="#ffe5c7" d="M328 9h1v5h-1z"/></g><g class="star" style="animation-delay:-5.48s;animation-duration:6.52s"><path fill="#ffe5c7" d="M378 29h5v1h-5z"/>
+<path fill="#ffe5c7" d="M380 27h1v5h-1z"/></g>
+<circle cx="355" cy="48" r="17" fill="#ffdbb1"/>
+<path fill="#675b78" d="M122 86L242 64 279 47 295 36 306 36 325 49 354 63 415 86Z"/>
+<path fill="#dfc2c0" d="M279 47L295 36H306L325 49 310 44 313 48 302 43 297 47 295 43Z"/>
+<path fill="#4b435e" d="M0 66L84 73 173 64 229 72 263 66 325 78 365 66 400 68 452 57 480 60V86H0Z"/>
+<path fill="#302f48" d="M0 76L79 72 158 80 205 76 265 82 316 76 361 79 455 68 480 71V86H0Z"/>
+<path fill="#17192f" d="M0 83H480V86H0ZM360 78H442V84H360Z"/>
+<g transform="translate(0 -21)"><path fill="#17192f" d="M378 100v-9h2v-7h3v-4h-2v-4h-2V63l7 6h9l7-6v14h-2v4h-3v4h3v5h2v10z"/>
+<g id="tail" fill="#17192f">
+<path d="M396 94h13v-2h4v-3h2v-4h5v6h-2v3h-3v2h-4v2h-15z"/>
+<g id="tip"><path d="M415 89v-6h-2v-3h-3v-2h-2v-5h2v-2h4v3h-1v2h3v3h2v3h2v7z"/></g></g></g>
+<text x="22" y="51" font-family="DejaVu Sans Mono,monospace" font-size="26" font-weight="bold" letter-spacing="-1" fill="#fff6ed">venki<tspan fill="#ffd7ad">_</tspan></text>
+</svg>
