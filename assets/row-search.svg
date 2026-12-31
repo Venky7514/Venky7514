@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="22">
+<style>@media(max-width:202px){text{font-size:12px}}@media(max-width:174px){text{font-size:10px}}@media(prefers-color-scheme:dark){text{fill:#58a6ff}}</style>
+<title>Stalker Search</title>
+<g transform="scale(.647)"><rect width="34" height="34" fill="#282438"/><path transform="translate(5 5)" fill="#ff9b80" fill-rule="evenodd" d="M3 7h2V5h2V3h8v2h2v2h2v8h-2v2h-2v2H7v-2H5v-2H3z M7 7v8h8V7z M17 17h3v3h3v3h-4v-3h-2z"/></g>
+<text x="30" y="16" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#3481cf">Stalker Search</text>
+</svg>

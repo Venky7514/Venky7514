@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="22">
+<style>@media(max-width:202px){text{font-size:12px}}@media(max-width:174px){text{font-size:10px}}@media(prefers-color-scheme:dark){text{fill:#58a6ff}}</style>
+<title>Fedora Sway Dotfiles</title>
+<g transform="scale(.647)"><rect width="34" height="34" fill="#282438"/><path transform="translate(5 5)" fill="#c8aeff" fill-rule="evenodd" d="M2 3h20v16h-8v2h4v2H6v-2h4v-2H2z M5 6v10h5V6z M13 6v4h6V6z M13 12v4h6v-4z"/></g>
+<text x="30" y="16" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="14" fill="#3481cf">Fedora Sway Dotfiles</text>
+</svg>

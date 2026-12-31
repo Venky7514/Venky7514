@@ -5,12 +5,12 @@ I build AI models and OSINT tools. I also benchmark storage devices.
 <samp>C++ · C · Python · Rust</samp>
 
 <table>
-<thead><tr><th width="1100" align="left">~/projects</th><th align="right">Stars</th></tr></thead>
+<thead><tr><th width="1100" align="left"><img src="assets/project-index.svg" width="100%" align="absmiddle" alt="~/projects"></th><th align="right">Stars</th></tr></thead>
 <tbody>
-<tr><td><img src="assets/search.svg" width="22" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Venky7514/Stalker-Search"><strong>Stalker Search</strong></a><br>Personal privacy scanner.</td><td align="right">☆ 194</td></tr>
-<tr><td><img src="assets/flash.svg" width="22" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Venky7514/FlashTruth"><strong>FlashTruth</strong></a><br>PC hardware benchmarks.</td><td align="right">☆ 3</td></tr>
-<tr><td><img src="assets/sway.svg" width="22" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/Venky7514/fedora-sway-dotfiles"><strong>Fedora Sway Dotfiles</strong></a><br>My Sway setup on Fedora.</td><td align="right">☆ 10</td></tr>
-<tr><td><img src="assets/folder.svg" width="22" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/prash-p/anything"><strong>Anything</strong></a><br>Desktop search · Contributor</td><td align="right">☆ 451</td></tr>
+<tr><td><a href="https://github.com/Venky7514/Stalker-Search"><img src="assets/row-search.svg" width="314" align="absmiddle" alt="Stalker Search"></a> Personal privacy scanner.</td><td align="right">☆ 194</td></tr>
+<tr><td><a href="https://github.com/Venky7514/FlashTruth"><img src="assets/row-flash.svg" width="314" align="absmiddle" alt="FlashTruth"></a> PC hardware benchmarks.</td><td align="right">☆ 3</td></tr>
+<tr><td><a href="https://github.com/Venky7514/fedora-sway-dotfiles"><img src="assets/row-sway.svg" width="314" align="absmiddle" alt="Fedora Sway Dotfiles"></a> My Sway setup on Fedora.</td><td align="right">☆ 10</td></tr>
+<tr><td><a href="https://github.com/prash-p/anything"><img src="assets/row-folder.svg" width="314" align="absmiddle" alt="Anything"></a> Desktop search · Contributor</td><td align="right">☆ 451</td></tr>
 </tbody>
 </table>
 
