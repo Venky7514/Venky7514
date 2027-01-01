@@ -10,7 +10,7 @@ I build AI models and OSINT tools. I also benchmark storage devices.
 <tr><td><a href="https://github.com/Venky7514/Stalker-Search"><img src="assets/row-search.svg" width="314" align="absmiddle" alt="Stalker Search"></a> Personal privacy scanner.</td><td align="right">☆ 194</td></tr>
 <tr><td><a href="https://github.com/Venky7514/FlashTruth"><img src="assets/row-flash.svg" width="314" align="absmiddle" alt="FlashTruth"></a> PC hardware benchmarks.</td><td align="right">☆ 3</td></tr>
 <tr><td><a href="https://github.com/Venky7514/fedora-sway-dotfiles"><img src="assets/row-sway.svg" width="314" align="absmiddle" alt="Fedora Sway Dotfiles"></a> My Sway setup on Fedora.</td><td align="right">☆ 10</td></tr>
-<tr><td><a href="https://github.com/prash-p/anything"><img src="assets/row-folder.svg" width="314" align="absmiddle" alt="Anything"></a> Desktop search · Contributor</td><td align="right">☆ 451</td></tr>
+<tr><td><a href="https://github.com/prash-p/anything"><img src="assets/row-folder.svg" width="314" align="absmiddle" alt="Anything"></a> Desktop search · Contributor</td><td align="right">☆ 452</td></tr>
 </tbody>
 </table>
 
